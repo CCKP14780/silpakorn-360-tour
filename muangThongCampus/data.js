@@ -8,7 +8,7 @@ var APP_DATA = {
         "cn": "艺术大学蒙通他尼校区俯视图"
       },
       "category": "landmark",
-      "card_image": "../muangThongCampus/img/stillImages/stillDroneImage_mt001.jpg",
+      "card_image": "../muangThongCampus/img/stillImages/stillDroneImage_mt002.jpg",
       "levels": [
         {
           "tileSize": 256,
@@ -36,14 +36,14 @@ var APP_DATA = {
       },
       "linkHotspots": [
         {
-          "yaw": 0.01763235915431771,
+          "yaw": -0.71763235915431771,
           "pitch": 1.089026886846037,
           "rotation": 0,
           "target": "1-map01_p360_mt001"
         },
         {
-          "yaw": 0.06531453076691562,
-          "pitch": 0.427962397362295,
+          "yaw": -0.09531453076691562,
+          "pitch": 0.727962397362295,
           "rotation": 0,
           "target": "2-map02_p360_mt001"
         }
@@ -58,7 +58,7 @@ var APP_DATA = {
         "cn": "艺术大学蒙通他尼校区主入口"
       },
       "category": "landmark",
-      "card_image": "../muangThongCampus/img/stillImages/mainEntrance_mt001.jpg",
+      "card_image": "../muangThongCampus/img/stillImages/mainEntrance_mt004.jpg",
       "levels": [
         {
           "tileSize": 256,
@@ -102,7 +102,7 @@ var APP_DATA = {
             "en": "City Campus is an urban learning hub that supports education in digital technology, creative media, business, management, and international programs. It reflects Silpakorn University’s commitment to integrating art, technology, business, and contemporary learning. Located in Muang Thong Thani, the campus connects learning with the urban environment, business districts, event venues, and surrounding services. It provides students with opportunities to learn through classroom instruction, extracurricular activities, and engagement with industry, while continuing to develop as a contemporary learning environment with an international outlook.",
             "cn": "City Campus 是一座位于城市中的学习园区，提供数字技术、创意媒体、商业、管理及国际课程等领域的教育，体现了艺术大学将艺术、科技、商业与现代教育相结合的发展理念。校区坐落于蒙通他尼，与城市环境、商业中心、活动场馆及周边公共服务紧密相连，为学生提供课堂学习、课外活动及产业实践相结合的学习体验，并持续发展成为面向国际的现代化学习空间。"
           },
-          "image": "../muangThongCampus/img/stillImages/mainEntrance_mt001.jpg"
+          "image": "../muangThongCampus/img/stillImages/mainEntrance_mt005.jpg"
         }
       ]
     },
@@ -114,7 +114,7 @@ var APP_DATA = {
         "cn": "艺术大学蒙通他尼校区"
       },
       "category": "faculty",
-      "card_image": "../muangThongCampus/img/stillImages/lawnStill_mt001.jpg",
+      "card_image": "../muangThongCampus/img/stillImages/lawnStill_mt002.jpg",
       "levels": [
         {
           "tileSize": 256,
@@ -142,7 +142,7 @@ var APP_DATA = {
       },
       "linkHotspots": [
         {
-          "yaw": -0.5861595112407123,
+          "yaw": -10.8861595112407123,
           "pitch": 0.0056402062203027015,
           "rotation": 0,
           "target": "1-map01_p360_mt001"
@@ -150,8 +150,8 @@ var APP_DATA = {
       ],
       "infoHotspots": [
         {
-          "yaw": 2.9973636242785293,
-          "pitch": -0.04111835522646601,
+          "yaw": 23.9973636242785293,
+          "pitch": -0.74111835522646601,
           "title": {
             "th": "อาคารศูนย์การเรียนรู้นานาชาติ",
             "en": "International Learning Center Building",
@@ -162,11 +162,11 @@ var APP_DATA = {
             "en": "This is a new building of Silpakorn University, Muang Thong Thani. It plays an important role in expanding the university’s learning spaces in order to support the growth of faculties and programs in digital, business, and international fields. The building includes teaching and learning spaces for the Faculty of Management Science, Silpakorn University International College, or SUIC, and the International Learning Center, or ILC. It also includes the central library and supports the vocational certificate program in Hotel Studies under the Thai–French Institute of Hospitality and Tourism, in collaboration with Vatel Academy, France.",
             "cn": "国际学习中心大楼是艺术大学蒙通他尼校区的新建教学楼，在扩展大学学习空间、支持数字技术、商业及国际课程的发展方面发挥着重要作用。大楼设有管理科学学院、艺术大学国际学院（SUIC）及国际学习中心（ILC）的教学空间，同时设有中央图书馆，并为泰法酒店与旅游学院与法国 Vatel Academy 合作开设的酒店专业职业证书课程提供教学设施。"
           },
-          "image": "../muangThongCampus/img/stillImages/internationalBuilding_mt002.jpg"
+          "image": "../muangThongCampus/img/stillImages/internationalBuilding_mt004.jpg"
         },
         {
-          "yaw": 1.7921628744853653,
-          "pitch": -0.04749162489031633,
+          "yaw": 22.9921628744853653,
+          "pitch": -0.59749162489031633,
           "title": {
             "th": "อาคารเมืองทองธานี",
             "en": "Muang Thong Thani Building",
@@ -177,7 +177,7 @@ var APP_DATA = {
             "en": "This building was designed under the concept of “contemporary architecture that connects nature, climate, and flexibility of use.” It was inspired by the idea of “lightness” in traditional Thai architecture, combined with the concept of Thai Modern Tropical Architecture. The building is elevated above the ground, similar to a traditional Thai house, in order to support air circulation and reduce heat from the ground. The building walls are designed in overlapping layers, creating openings that allow natural wind to continuously flow into the interior space. In addition, the building is located above the original pond area, using the natural environment to help reduce temperature and create an atmosphere suitable for learning. Inside, the building supports teaching and learning in digital technology, creative media, design, and creative business. It consists of classrooms, studios, activity spaces, and co-working spaces that support contemporary learning. The interior space is organized into three main parts: circulation areas around the building, an open central hall that connects activities on each floor, and spaces that are harmoniously connected with the surrounding landscape.",
             "cn": "蒙通他尼大楼的设计理念是“融合自然、气候与空间灵活性的现代建筑”。建筑灵感源于泰国传统建筑的“轻盈”特色，并结合现代热带建筑设计理念。建筑整体采用高架设计，如同传统泰式高脚屋，有助于空气流通并减少地面热量传递。建筑外墙采用层叠式设计，形成自然通风的开口，使空气能够持续流入室内。此外，建筑建于原有池塘之上，利用周围自然环境降低温度，营造舒适的学习氛围。建筑内部设有数字技术、创意媒体、设计及创意商业等专业的教学空间，包括教室、工作室、活动空间及协作学习空间，以支持现代化教学。室内空间主要分为三个区域：环绕建筑的交通空间、连接各楼层活动的开放式中央大厅，以及与周围景观自然融合的学习空间。"
           },
-          "image": "../muangThongCampus/img/stillImages/building_mt001.jpg"
+          "image": "../muangThongCampus/img/stillImages/building_mt003.jpg"
         }
       ]
     }
